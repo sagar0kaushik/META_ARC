@@ -73,7 +73,7 @@ export default function CardFileHero() {
     if (event.key === 'Escape') choose(null);
   }}>
     <div className="file-hero-masthead">
-      <Link to="/" aria-label="META ARC home"><img src="/meta-arc-wordmark.svg" alt="META ARC" width="792" height="132" /></Link>
+      <Link to="/" aria-label="KHOMAY CLAD home"><img src="/khomay-clad-white.png" alt="KHOMAY CLAD" width="792" height="132" /></Link>
       <span>Architectural elevation studio</span>
       <Link to="/contact" className="file-hero-contact">Start a project <ArrowUpRight size={14} /></Link>
     </div>

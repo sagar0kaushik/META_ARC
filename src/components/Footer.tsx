@@ -16,7 +16,7 @@ export default function Footer() {
             <span className="text-[11px] font-mono uppercase tracking-wide-arch text-[#737373] block mb-3">
               ARCHITECTURAL ELEVATION STUDIO
             </span>
-            <Link to="/" aria-label="META ARC Home"><img src="/meta-arc-logo.svg" alt="META ARC" width="792" height="707" className="w-32 sm:w-40 h-auto" /></Link>
+            <Link to="/" aria-label="KHOMAY CLAD Home"><img src="/khomay-clad-white.png" alt="KHOMAY CLAD" width="792" height="420" className="w-32 sm:w-40 h-auto" /></Link>
             <p className="text-[#A3A3A3] text-sm sm:text-base max-w-md mt-3 leading-relaxed">
               Materials, form and possibilities for distinctive exteriors. Thoughtfully selected surfaces for expressive architecture.
             </p>
@@ -154,7 +154,7 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-[#262626] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#737373]">
-          <p>© {currentYear} META ARC. All rights reserved. Architectural Elevation Studio.</p>
+          <p>© {currentYear} KHOMAY CLAD. All rights reserved. Architectural Elevation Studio.</p>
           <div className="flex items-center gap-6">
             <Link to="/privacy" className="hover:text-white transition-colors">
               Privacy Policy

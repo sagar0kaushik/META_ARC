@@ -24,7 +24,7 @@ export default function PrivacyPage() {
           Privacy Policy
         </h1>
         <p className="text-xs font-mono text-[#737373] mb-12">
-          Effective Date: January 1, 2026 // META ARC Architectural Elevation Studio
+          Effective Date: January 1, 2026 // KHOMAY CLAD Architectural Elevation Studio
         </p>
 
         <div className="space-y-8 text-sm text-[#A3A3A3] leading-relaxed font-light">
@@ -33,7 +33,7 @@ export default function PrivacyPage() {
               01 // Architectural Drawing &amp; CAD Confidentiality
             </h2>
             <p>
-              When you submit architectural elevations, CAD files (.dwg, .dxf), BIM models, or PDF specifications through our Drawing Upload Portal or Consultation forms, META ARC treats all submitted materials as confidential trade documents. These files are strictly accessed by authorized studio partners and technical engineers to calculate material quantities, wind-load suitability, and joint detailing.
+              When you submit architectural elevations, CAD files (.dwg, .dxf), BIM models, or PDF specifications through our Drawing Upload Portal or Consultation forms, KHOMAY CLAD treats all submitted materials as confidential trade documents. These files are strictly accessed by authorized studio partners and technical engineers to calculate material quantities, wind-load suitability, and joint detailing.
             </p>
           </section>
 
@@ -42,7 +42,7 @@ export default function PrivacyPage() {
               02 // Contact Information Handling
             </h2>
             <p>
-              Contact details such as client names, firm associations, email addresses, and phone/WhatsApp numbers are utilized exclusively for direct communication regarding your specific architectural projects. META ARC does not sell, license, or distribute your private client information to third-party telemarketers.
+              Contact details such as client names, firm associations, email addresses, and phone/WhatsApp numbers are utilized exclusively for direct communication regarding your specific architectural projects. KHOMAY CLAD does not sell, license, or distribute your private client information to third-party telemarketers.
             </p>
           </section>
 

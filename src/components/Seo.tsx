@@ -16,7 +16,7 @@ export default function Seo() {
     meta('robots', data.noindex ? 'noindex,follow' : 'index,follow,max-image-preview:large');
     meta('og:title', data.title, true); meta('og:description', data.description, true);
     meta('og:url', data.canonical, true); meta('og:image', data.image, true);
-    meta('og:type', 'website', true); meta('og:site_name', 'META ARC', true);
+    meta('og:type', 'website', true); meta('og:site_name', 'KHOMAY CLAD', true);
     meta('twitter:card', 'summary_large_image'); meta('twitter:title', data.title); meta('twitter:description', data.description); meta('twitter:image', data.image);
     let canonical = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
     if (!canonical) { canonical = document.createElement('link'); canonical.rel = 'canonical'; document.head.appendChild(canonical); }

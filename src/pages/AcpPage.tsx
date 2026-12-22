@@ -1,3 +1,4 @@
+import { submitEnquiry } from '../lib/enquiry';
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -24,11 +25,15 @@ export default function AcpPage() {
   const [phone, setPhone] = useState('');
   const [sqft, setSqft] = useState('');
   const [finishRequirement, setFinishRequirement] = useState('');
+  const [loading,setLoading]=useState(false);
+  const [error,setError]=useState('');
   const [submitted, setSubmitted] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    setSubmitted(true);
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();if(loading)return;setError('');setLoading(true);
+    try {await submitEnquiry({name,phone,city:demandCity,sqft,message:finishRequirement,source:'ACP quotation',materialInterest:'ACP / HPL'});setSubmitted(true);}
+    catch(error){setError(error instanceof Error ? error.message : 'Unable to save enquiry.');}
+    finally{setLoading(false);}
   };
 
   const ncrTerritories = [
@@ -121,7 +126,7 @@ export default function AcpPage() {
             </h1>
 
             <p className="text-base sm:text-xl text-[#A3A3A3] font-light leading-relaxed max-w-3xl mb-10">
-              Rather than restricting your design vision to pre-set catalogue sheets, META ARC engineers, CNC routes, and fabricates Aluminium Composite Panels (ACP) and High-Pressure Laminates (HPL) on-demand — tailored directly to the architectural brief, required dimensions, fire safety rating, and shade specifications of your project across Delhi, Gurugram, Noida &amp; NCR.
+              Rather than restricting your design vision to pre-set catalogue sheets, KHOMAY CLAD engineers, CNC routes, and fabricates Aluminium Composite Panels (ACP) and High-Pressure Laminates (HPL) on-demand — tailored directly to the architectural brief, required dimensions, fire safety rating, and shade specifications of your project across Delhi, Gurugram, Noida &amp; NCR.
             </p>
 
             <div className="flex flex-wrap items-center gap-4 sm:gap-6">
@@ -272,6 +277,8 @@ export default function AcpPage() {
             <div className="lg:col-span-7 bg-[#100E0B] border border-[#262018] p-6 sm:p-8 rounded-2xl">
               {!submitted ? (
                 <form onSubmit={handleSubmit} className="flex flex-col gap-4">
+{error && <p role="alert" className="text-sm text-red-300">{error}</p>}
+{loading && <p role="status">Saving enquiry…</p>}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="text-[11px] font-mono uppercase tracking-wider text-[#737373] block mb-1.5">
@@ -348,7 +355,7 @@ export default function AcpPage() {
 
                   <div className="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
                     <button
-                      type="submit"
+                      type="submit" disabled={loading}
                       className="w-full sm:w-auto px-8 py-3.5 rounded-full bg-amber-400 hover:bg-amber-300 text-black font-medium text-xs uppercase tracking-wider transition-all shadow-md inline-flex items-center justify-center gap-2"
                     >
                       <span>Transmit NCR Demand</span>

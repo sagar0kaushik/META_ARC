@@ -375,12 +375,12 @@ export default function HomePage() {
       </section>
 
       {/* ============================================================
-          SECTION G — MEET THE PARTNERS (05 / PEOPLE BEHIND META ARC)
+          SECTION G — MEET THE PARTNERS (05 / PEOPLE BEHIND KHOMAY CLAD)
       ============================================================ */}
       <section className="section-spacing section-padding max-w-content mx-auto border-t border-[#262626]">
         <div className="mb-16">
           <span className="text-[11px] font-mono uppercase tracking-wide-arch text-[#737373] block mb-3">
-            05 / PEOPLE BEHIND META ARC
+            05 / PEOPLE BEHIND KHOMAY CLAD
           </span>
           <h2 className="text-section font-light tracking-tight text-[#F5F5F3]">
             Built on a shared vision.

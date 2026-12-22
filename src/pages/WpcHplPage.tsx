@@ -398,7 +398,7 @@ export default function WpcHplPage() {
               Precision extrusion with custom profile dies.
             </h2>
             <p className="text-sm sm:text-base text-[#A3A3A3] font-light leading-relaxed mb-8">
-              Operating our dedicated composite facility in Rai Industrial Area, Sonipat, META ARC provides architects with custom profile die manufacturing, bespoke fluting geometries, and batch-consistent pre-finished spans delivered onto Pan-India construction sites.
+              Operating our dedicated composite facility in Rai Industrial Area, Sonipat, KHOMAY CLAD provides architects with custom profile die manufacturing, bespoke fluting geometries, and batch-consistent pre-finished spans delivered onto Pan-India construction sites.
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <Link

@@ -271,7 +271,7 @@ img { backface-visibility: hidden; }
 /* Card-file hero — overlapping material swatches with a continuous pointer wave. */
 .file-hero { position: relative; isolation: isolate; background: #111211; color: #f0efe9; overflow: hidden; min-height: 100svh; }
 .file-hero-masthead { padding: 26px 3vw; display: flex; align-items: center; justify-content: space-between; gap: 24px; font-size: 10px; }
-.file-hero-masthead img { width: 98px; height: auto; }
+.file-hero-masthead img { width: 170px; height: auto; }
 .file-hero-masthead > span { color: #868783; font-size: 9px; text-transform: uppercase; letter-spacing: .16em; }
 .file-hero-contact { display: inline-flex; gap: 14px; align-items: center; min-height: 30px; }
 .file-hero-intro { display: grid; grid-template-columns: 1.2fr 1fr; align-items: end; gap: 4vw; padding: 38px 3vw 56px; }
@@ -314,7 +314,7 @@ img { backface-visibility: hidden; }
   box-shadow: 0 8px 28px rgba(0,0,0,.18), inset 0 1px 0 rgba(255,255,255,.18);
   pointer-events: auto;
 }
-.nav-wordmark { width: 88px; height: auto; }
+.nav-wordmark { width: 160px; height: auto; }
 .thin-nav > .absolute { display: none; }
 
 /* Expanding fill stays behind the label and follows focus as well as hover. */
@@ -355,7 +355,7 @@ img { backface-visibility: hidden; }
 @media (max-width: 767px) {
   .file-hero-masthead { padding: 18px 20px; }
   .file-hero-masthead > span { display: none; }
-  .file-hero-masthead img { width: 85px; }
+  .file-hero-masthead img { width: 140px; }
   .file-hero-intro { display: block; padding: 22px 20px 0; }
   .file-hero-heading { font-size: clamp(43px, 9.7vw, 72px); line-height: .97; }
   .file-hero-summary { margin-top: 24px; font-size: 12px; }
@@ -370,7 +370,7 @@ img { backface-visibility: hidden; }
   .file-controls { margin-left: auto; }
   .file-selection strong { font-size: 15px; }
   .thin-nav { min-height: 44px; }
-  .nav-wordmark { width: 78px; }
+  .nav-wordmark { width: 130px; }
   .thin-nav button { min-height: 40px; }
   .gradient-opening, .gradient-message, .gradient-ending { padding: 28px 24px; }
   .gradient-ending { flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 24px; }

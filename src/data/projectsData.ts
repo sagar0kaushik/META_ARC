@@ -46,7 +46,7 @@ export const projects: ProjectStudy[] = [
     "category": "Metal Façades",
     "type": "Residential",
     "material": "Metal facade",
-    "description": "Silver Scalloped Arch: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Silver Scalloped Arch: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/attachment-01.webp",
     "galleryImages": [
@@ -67,7 +67,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Warm Corner Elevation: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Warm Corner Elevation: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-01.webp",
     "galleryImages": [
@@ -88,7 +88,7 @@ export const projects: ProjectStudy[] = [
     "category": "Metal Façades",
     "type": "Residential",
     "material": "Metal facade",
-    "description": "Hexagonal Feature Frame: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Hexagonal Feature Frame: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/attachment-02.webp",
     "galleryImages": [
@@ -109,7 +109,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Planted Balcony Residence: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Planted Balcony Residence: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-02.webp",
     "galleryImages": [
@@ -130,7 +130,7 @@ export const projects: ProjectStudy[] = [
     "category": "Metal Façades",
     "type": "Residential",
     "material": "Metal facade",
-    "description": "Warm Metallic Curved Elevation: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Warm Metallic Curved Elevation: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/attachment-03.webp",
     "galleryImages": [
@@ -151,7 +151,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Stone Frame Residence: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Stone Frame Residence: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-03.webp",
     "galleryImages": [
@@ -172,7 +172,7 @@ export const projects: ProjectStudy[] = [
     "category": "Metal Façades",
     "type": "Residential",
     "material": "Metal facade",
-    "description": "Silver Shingle Frame: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Silver Shingle Frame: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/attachment-04.webp",
     "galleryImages": [
@@ -193,7 +193,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Sculpted Balcony Elevation: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Sculpted Balcony Elevation: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-04.webp",
     "galleryImages": [
@@ -214,7 +214,7 @@ export const projects: ProjectStudy[] = [
     "category": "Metal Façades",
     "type": "Residential",
     "material": "Metal facade",
-    "description": "Copper Geometric Envelope: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Copper Geometric Envelope: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/attachment-05.webp",
     "galleryImages": [
@@ -235,7 +235,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Silver Frame Residence: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Silver Frame Residence: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-05.webp",
     "galleryImages": [
@@ -256,7 +256,7 @@ export const projects: ProjectStudy[] = [
     "category": "Metal Façades",
     "type": "Residential",
     "material": "Metal facade",
-    "description": "Parametric Coin Screen: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Parametric Coin Screen: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/attachment-06.webp",
     "galleryImages": [
@@ -277,7 +277,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Layered Linear Elevation: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Layered Linear Elevation: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-06.webp",
     "galleryImages": [
@@ -298,7 +298,7 @@ export const projects: ProjectStudy[] = [
     "category": "Metal Façades",
     "type": "Residential",
     "material": "Metal facade",
-    "description": "Graphite Panel Elevation: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Graphite Panel Elevation: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/attachment-07.webp",
     "galleryImages": [
@@ -319,7 +319,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Warm Horizontal Bands: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Warm Horizontal Bands: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-07.webp",
     "galleryImages": [
@@ -340,7 +340,7 @@ export const projects: ProjectStudy[] = [
     "category": "Metal Façades",
     "type": "Residential",
     "material": "Metal facade",
-    "description": "Golden Folded Corner: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Golden Folded Corner: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/attachment-08.webp",
     "galleryImages": [
@@ -361,7 +361,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Elevation in Progress: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Elevation in Progress: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-08.webp",
     "galleryImages": [
@@ -382,7 +382,7 @@ export const projects: ProjectStudy[] = [
     "category": "Metal Façades",
     "type": "Details",
     "material": "Metal facade",
-    "description": "Scalloped Metal Detail: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Scalloped Metal Detail: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/attachment-09.webp",
     "galleryImages": [
@@ -403,7 +403,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Twin Stone Frames: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Twin Stone Frames: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-09.webp",
     "galleryImages": [
@@ -424,7 +424,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Curved Soffit and Fluted Wall: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Curved Soffit and Fluted Wall: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/attachment-10.webp",
     "galleryImages": [
@@ -445,7 +445,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Vertical Stone Frame: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Vertical Stone Frame: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-10.webp",
     "galleryImages": [
@@ -466,7 +466,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Terracotta Frame Residence: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Terracotta Frame Residence: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-11.webp",
     "galleryImages": [
@@ -487,7 +487,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Curved Crown Elevation: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Curved Crown Elevation: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-12.webp",
     "galleryImages": [
@@ -508,7 +508,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Details",
     "material": "Exterior facade",
-    "description": "Entrance Portal Detail: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Entrance Portal Detail: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-13.webp",
     "galleryImages": [
@@ -529,7 +529,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Angular Balcony Frame: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Angular Balcony Frame: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-14.webp",
     "galleryImages": [
@@ -550,7 +550,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Brick and Screen Elevation: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Brick and Screen Elevation: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-15.webp",
     "galleryImages": [
@@ -571,7 +571,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Stone Spine Residence: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Stone Spine Residence: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-16.webp",
     "galleryImages": [
@@ -592,7 +592,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Warm Portal Residence: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Warm Portal Residence: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-17.webp",
     "galleryImages": [
@@ -613,7 +613,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Textured Vertical Screen: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Textured Vertical Screen: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-18.webp",
     "galleryImages": [
@@ -634,7 +634,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Framed Elevation in Progress: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Framed Elevation in Progress: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-19.webp",
     "galleryImages": [
@@ -655,7 +655,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Commercial",
     "material": "Exterior facade",
-    "description": "Geometric Commercial Front: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Geometric Commercial Front: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-20.webp",
     "galleryImages": [
@@ -676,7 +676,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "White Frame Residence: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "White Frame Residence: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-21.webp",
     "galleryImages": [
@@ -697,7 +697,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Details",
     "material": "Exterior facade",
-    "description": "Dark Entrance Detail: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Dark Entrance Detail: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-22.webp",
     "galleryImages": [
@@ -718,7 +718,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Linear Balcony Residence: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Linear Balcony Residence: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-23.webp",
     "galleryImages": [
@@ -739,7 +739,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Tall Copper-Tone Frame: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Tall Copper-Tone Frame: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-24.webp",
     "galleryImages": [
@@ -760,7 +760,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Side Elevation Study: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Side Elevation Study: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-25.webp",
     "galleryImages": [
@@ -781,7 +781,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Recessed Balcony Frame: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Recessed Balcony Frame: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-26.webp",
     "galleryImages": [
@@ -802,7 +802,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Rounded Balcony Residence: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Rounded Balcony Residence: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-27.webp",
     "galleryImages": [
@@ -823,7 +823,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Stone and Timber-Tone Elevation: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Stone and Timber-Tone Elevation: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-28.webp",
     "galleryImages": [
@@ -844,7 +844,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Bold Horizontal Residence: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Bold Horizontal Residence: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-29.webp",
     "galleryImages": [
@@ -865,7 +865,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Vertical Feature Wall: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Vertical Feature Wall: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-30.webp",
     "galleryImages": [
@@ -886,7 +886,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Street Corner Residence: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Street Corner Residence: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-31.webp",
     "galleryImages": [
@@ -907,7 +907,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Terracotta Screen Residence: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Terracotta Screen Residence: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-32.webp",
     "galleryImages": [
@@ -928,7 +928,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Balcony Rhythm Elevation: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Balcony Rhythm Elevation: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-33.webp",
     "galleryImages": [
@@ -949,7 +949,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Floating Feature Frame: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Floating Feature Frame: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-34.webp",
     "galleryImages": [
@@ -970,7 +970,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Layered Stone Residence: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Layered Stone Residence: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-35.webp",
     "galleryImages": [
@@ -991,7 +991,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Graphite Canopy Residence: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Graphite Canopy Residence: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-36.webp",
     "galleryImages": [
@@ -1012,7 +1012,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Deep Frame Residence: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Deep Frame Residence: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-37.webp",
     "galleryImages": [
@@ -1033,7 +1033,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Stone Portal Elevation: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Stone Portal Elevation: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-38.webp",
     "galleryImages": [
@@ -1054,7 +1054,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Warm Geometric Residence: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Warm Geometric Residence: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-39.webp",
     "galleryImages": [
@@ -1075,7 +1075,7 @@ export const projects: ProjectStudy[] = [
     "category": "Exterior Elevations",
     "type": "Residential",
     "material": "Exterior facade",
-    "description": "Marble-Tone Feature Frame: architectural surfaces, proportions and facade details from the META ARC project gallery.",
+    "description": "Marble-Tone Feature Frame: architectural surfaces, proportions and facade details from the KHOMAY CLAD project gallery.",
     "conceptStory": "Explore the photographed elevation and its arrangement of frames, screens and exterior surfaces. Contact the studio to discuss a similar approach for your building.",
     "image": "/projects/latest/drive-40.webp",
     "galleryImages": [

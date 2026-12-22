@@ -177,7 +177,7 @@ export default function MetalFacadesPage() {
               From calculation to sub-millimetre execution.
             </h3>
             <p className="text-sm sm:text-base text-[#A3A3A3] leading-relaxed mb-4">
-              META ARC brings bespoke architectural elevation consulting, parametric design translation, structural wind-load engineering, and state-of-the-art metal CNC fabrication to landmark projects across India.
+              KHOMAY CLAD brings bespoke architectural elevation consulting, parametric design translation, structural wind-load engineering, and state-of-the-art metal CNC fabrication to landmark projects across India.
             </p>
             <div className="flex flex-wrap items-center gap-4 text-xs font-mono text-[#E9E6DE]">
               <span className="flex items-center gap-1.5">

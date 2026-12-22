@@ -143,9 +143,10 @@ export default function Navbar({ onBookMeeting }: NavbarProps) {
           <Link
             to="/"
             className="flex items-center gap-2.5 shrink-0 group py-0.5"
-            aria-label="META ARC Home"
+            aria-label="KHOMAY CLAD Home"
           >
-            <img src="/meta-arc-wordmark.svg" alt="META ARC" width="792" height="132" className="nav-wordmark" />
+            <img src="/khomay-icon.png" alt="" width="32" height="32" className="h-8 w-8 object-contain" />
+            <span className="text-sm font-medium tracking-[0.12em] text-white">KHOMAY CLAD</span>
           </Link>
 
           {/* Center: Desktop Navigation Links with Light Typography & Active Capsule */}
@@ -301,7 +302,7 @@ export default function Navbar({ onBookMeeting }: NavbarProps) {
                   NAVIGATION
                 </span>
                 <span className="text-[10px] font-mono text-[#666]">
-                  META ARC STUDIO
+                  KHOMAY CLAD
                 </span>
               </div>
 

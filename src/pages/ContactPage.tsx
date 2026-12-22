@@ -1,3 +1,4 @@
+import { submitEnquiry } from '../lib/enquiry';
 import { useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Check, UploadCloud, FileText, X, ArrowRight, MessageSquare } from 'lucide-react';
@@ -12,6 +13,7 @@ export default function ContactPage({ onOpenConsultationModal }: ContactPageProp
   const [city, setCity] = useState('');
   const [message, setMessage] = useState('');
   const [files, setFiles] = useState<File[]>([]);
+  const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [ticketId, setTicketId] = useState('');
@@ -23,17 +25,13 @@ export default function ContactPage({ onOpenConsultationModal }: ContactPageProp
     }
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    setLoading(true);
-
-    const generatedId = `MA-${new Date().getFullYear()}-${Math.floor(1000 + Math.random() * 9000)}`;
-
-    setTimeout(() => {
-      setTicketId(generatedId);
-      setLoading(false);
-      setSubmitted(true);
-    }, 700);
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault(); if(loading) return; setError(''); setLoading(true);
+    try {
+      const result = await submitEnquiry({name:firstName,phone:phoneNumber,city,message,source:'Contact / drawing enquiry'},files[0]);
+      setTicketId(result.requestId); setSubmitted(true);
+    } catch(error) {setError(error instanceof Error ? error.message : 'Unable to save enquiry.');}
+    finally {setLoading(false);}
   };
 
   return (
@@ -189,42 +187,10 @@ export default function ContactPage({ onOpenConsultationModal }: ContactPageProp
                   />
                 </div>
 
-                {/* Optional Drawing Attachment Dropzone */}
-                <div className="pt-1">
-                  <input
-                    type="file"
-                    ref={fileInputRef}
-                    onChange={handleFileChange}
-                    multiple
-                    accept=".pdf,.dwg,.dxf,.jpg,.jpeg,.png"
-                    className="hidden"
-                  />
-                  {files.length === 0 ? (
-                    <button
-                      type="button"
-                      onClick={() => fileInputRef.current?.click()}
-                      className="w-full py-2.5 px-3 rounded-lg border border-dashed border-[#2D2319] hover:border-[#C4973B]/50 bg-[#120F0C]/50 text-xs font-mono text-[#8A847B] hover:text-[#C4973B] flex items-center justify-center gap-2 transition-colors"
-                    >
-                      <UploadCloud size={14} />
-                      <span>Attach drawings or site photos (PDF, DWG, JPG) — Optional</span>
-                    </button>
-                  ) : (
-                    <div className="p-3 rounded-lg bg-[#14110E] border border-[#2D2319] flex items-center justify-between text-xs">
-                      <div className="flex items-center gap-2 text-white truncate">
-                        <FileText size={14} className="text-[#C4973B] shrink-0" />
-                        <span className="truncate">{files.map((f) => f.name).join(', ')}</span>
-                      </div>
-                      <button
-                        type="button"
-                        onClick={() => setFiles([])}
-                        className="text-[#737373] hover:text-white ml-2 p-1"
-                      >
-                        <X size={14} />
-                      </button>
-                    </div>
-                  )}
-                </div>
-
+                <label className="text-xs text-[#A3A3A3]">Attach drawing or site photo (optional, max 4 MB)
+                  <input type="file" accept=".jpg,.jpeg,.png,.pdf,.dwg" onChange={handleFileChange} className="block w-full mt-2 text-sm" />
+                </label>
+                {error && <p role="alert" className="text-sm text-red-300">{error}</p>}
                 {/* Submit Button */}
                 <div className="pt-2">
                   <button

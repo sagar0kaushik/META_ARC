@@ -1,10 +1,10 @@
 import { build } from 'esbuild';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
-await build({ entryPoints: ['src/entry-server.tsx'], outfile: 'node_modules/.meta-arc-ssr.cjs', bundle: true, platform: 'node', format: 'cjs', jsx: 'automatic', external: ['react', 'react-dom', 'react-dom/server'], loader: { '.css': 'empty' } });
+await build({ entryPoints: ['src/entry-server.tsx'], outfile: 'node_modules/.KHOMAY CLAD-ssr.cjs', bundle: true, platform: 'node', format: 'cjs', jsx: 'automatic', external: ['react', 'react-dom', 'react-dom/server'], loader: { '.css': 'empty' } });
 const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 try {
-  const { render, indexableRoutes, routeAliases, getSeo, getStructuredData, siteUrl } = (await import('../node_modules/.meta-arc-ssr.cjs')).default;
+  const { render, indexableRoutes, routeAliases, getSeo, getStructuredData, siteUrl } = (await import('../node_modules/.KHOMAY CLAD-ssr.cjs')).default;
   let template = await readFile('dist/index.html', 'utf8');
   template = template.replace(/<title>.*?<\/title>/g, '').replace(/<meta (?:name="description"|property="og:[^"]+")[^>]*>/g, '');
   for (const route of [...indexableRoutes, '/404']) {
@@ -18,7 +18,7 @@ try {
   for (const [from, to] of Object.entries(routeAliases)) {
     const file = path.join('dist', from, 'index.html');
     await mkdir(path.dirname(file), { recursive: true });
-    await writeFile(file, `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=${to}"><link rel="canonical" href="${siteUrl}${to}"><title>Redirecting | META ARC</title></head><body><a href="${to}">Continue to META ARC</a></body></html>`);
+    await writeFile(file, `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=${to}"><link rel="canonical" href="${siteUrl}${to}"><title>Redirecting | KHOMAY CLAD</title></head><body><a href="${to}">Continue to KHOMAY CLAD</a></body></html>`);
   }
   await writeFile('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${indexableRoutes.map(route => `<url><loc>${siteUrl}${route}</loc></url>`).join('')}</urlset>`);
   await writeFile('dist/robots.txt', `User-agent: *\nAllow: /\nSitemap: ${siteUrl}/sitemap.xml\n`);

@@ -1,3 +1,4 @@
+import { submitEnquiry } from '../lib/enquiry';
 import { useBodyScrollLock } from '../hooks/useBodyScrollLock';
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -11,6 +12,7 @@ interface BookingModalProps {
 export default function BookingModal({ isOpen, onClose }: BookingModalProps) {
   const [formData, setFormData] = useState({
     name: '',
+    city: '',
     phone: '',
     email: '',
     organization: '',
@@ -21,6 +23,7 @@ export default function BookingModal({ isOpen, onClose }: BookingModalProps) {
     notes: '',
   });
 
+  const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [refId, setRefId] = useState('');
@@ -41,23 +44,18 @@ export default function BookingModal({ isOpen, onClose }: BookingModalProps) {
     };
   }, [isOpen, onClose]);
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    setLoading(true);
-
-    // Simulate consultation submission to secure studio endpoint
-    setTimeout(() => {
-      setLoading(false);
-      const generatedId = `ARC-REQ-${Math.floor(100000 + Math.random() * 900000)}`;
-      setRefId(generatedId);
-      setSubmitted(true);
-    }, 800);
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault(); if(loading) return;setError('');setLoading(true);
+    try {const result=await submitEnquiry({...formData,message:formData.notes,source:'Consultation booking'});setRefId(result.requestId);setSubmitted(true);}
+    catch(error){setError(error instanceof Error ? error.message : 'Unable to save enquiry.');}
+    finally{setLoading(false);}
   };
 
   const handleReset = () => {
     setSubmitted(false);
     setFormData({
       name: '',
+    city: '',
       phone: '',
       email: '',
       organization: '',
@@ -116,6 +114,8 @@ export default function BookingModal({ isOpen, onClose }: BookingModalProps) {
                 </p>
 
                 <form onSubmit={handleSubmit} className="flex flex-col gap-5">
+{error && <p role="alert" className="text-sm text-red-300">{error}</p>}
+<label className="block text-sm">City<input required value={formData.city} onChange={e=>setFormData({...formData,city:e.target.value})} className="mt-2 block w-full rounded-lg bg-neutral-900 border border-neutral-700 p-3" placeholder="Project city" /></label>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="block text-xs uppercase tracking-architectural text-[#A3A3A3] mb-1.5">

@@ -32,7 +32,7 @@ export function AnimatedStats() {
     });
     return () => media.revert();
   }, []);
-  return <section className="studio-stats" ref={root} aria-label="META ARC studio statistics">
+  return <section className="studio-stats" ref={root} aria-label="KHOMAY CLAD studio statistics">
     <div className="stats-grid max-w-content mx-auto section-padding">
       {stats.map(stat => <div className="stat-item" key={stat.label}>
         <div className="stat-number" aria-label={`${format(stat.value)}${stat.suffix}`}>

@@ -23,7 +23,7 @@ export default function AboutPage() {
             Specialized Material Hierarchy &amp; Geographic Reach
           </h2>
           <p className="text-sm sm:text-base text-[#A3A3A3] max-w-2xl font-light leading-relaxed">
-            META ARC structures its elevation capabilities into three distinct tiers with clear geographic execution mandates.
+            KHOMAY CLAD structures its elevation capabilities into three distinct tiers with clear geographic execution mandates.
           </p>
         </div>
 
@@ -252,7 +252,7 @@ export default function AboutPage() {
               Precision Architectural Metalcraft
             </h3>
             <p className="text-sm sm:text-base text-[#A3A3A3] leading-relaxed mb-4 font-light">
-              For all architectural metal façade systems, META ARC operates with end-to-end engineering excellence. Our studio unites computational parametric surface modelling, structural wind load analysis, and CNC tooling to deliver turnkey metal elevations from concept through micro-millimetre execution.
+              For all architectural metal façade systems, KHOMAY CLAD operates with end-to-end engineering excellence. Our studio unites computational parametric surface modelling, structural wind load analysis, and CNC tooling to deliver turnkey metal elevations from concept through micro-millimetre execution.
             </p>
             <p className="text-xs font-mono text-[#737373]">
               Featured systems: Coin Matrix, Leaf Matrix, Perforated Panels, Kinetic Facades, Rafters, and Cassettes.

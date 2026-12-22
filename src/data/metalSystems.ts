@@ -324,7 +324,7 @@ export const metalSystems: MetalSystem[] = [
   "name": "Triangle Cassette",
   "type": "Shingles & Cassettes",
   "subtitle": "Triangular cassette surfaces with raised geometric accents.",
-  "description": "Triangular cassette surfaces with raised geometric accents. Contact META ARC to discuss the finish, module dimensions and suitability for your elevation.",
+  "description": "Triangular cassette surfaces with raised geometric accents. Contact KHOMAY CLAD to discuss the finish, module dimensions and suitability for your elevation.",
   "application": "Architectural elevations, screens and feature detailing, subject to project review",
   "specs": [
     "Dimensions and material thickness to be confirmed for the project",
@@ -339,7 +339,7 @@ export const metalSystems: MetalSystem[] = [
   "name": "Kite Matrix Panel",
   "type": "Matrix & Screens",
   "subtitle": "A repeating kite-shaped matrix creates a layered geometric metal surface.",
-  "description": "A repeating kite-shaped matrix creates a layered geometric metal surface. Contact META ARC to discuss the finish, module dimensions and suitability for your elevation.",
+  "description": "A repeating kite-shaped matrix creates a layered geometric metal surface. Contact KHOMAY CLAD to discuss the finish, module dimensions and suitability for your elevation.",
   "application": "Architectural elevations, screens and feature detailing, subject to project review",
   "specs": [
     "Dimensions and material thickness to be confirmed for the project",
@@ -354,7 +354,7 @@ export const metalSystems: MetalSystem[] = [
   "name": "Mesh",
   "type": "Matrix & Screens",
   "subtitle": "An ornamental openwork metal screen with a repeating geometric pattern.",
-  "description": "An ornamental openwork metal screen with a repeating geometric pattern. Contact META ARC to discuss the finish, module dimensions and suitability for your elevation.",
+  "description": "An ornamental openwork metal screen with a repeating geometric pattern. Contact KHOMAY CLAD to discuss the finish, module dimensions and suitability for your elevation.",
   "application": "Architectural elevations, screens and feature detailing, subject to project review",
   "specs": [
     "Dimensions and material thickness to be confirmed for the project",
@@ -369,7 +369,7 @@ export const metalSystems: MetalSystem[] = [
   "name": "Hexa Kinetic",
   "type": "Kinetic & Parametric",
   "subtitle": "Hexagonal modules arranged as a textured kinetic facade pattern.",
-  "description": "Hexagonal modules arranged as a textured kinetic facade pattern. Contact META ARC to discuss the finish, module dimensions and suitability for your elevation.",
+  "description": "Hexagonal modules arranged as a textured kinetic facade pattern. Contact KHOMAY CLAD to discuss the finish, module dimensions and suitability for your elevation.",
   "application": "Architectural elevations, screens and feature detailing, subject to project review",
   "specs": [
     "Dimensions and material thickness to be confirmed for the project",
@@ -384,7 +384,7 @@ export const metalSystems: MetalSystem[] = [
   "name": "Fish Tails",
   "type": "Shingles & Cassettes",
   "subtitle": "Overlapping angular metal forms create a fish-tail surface pattern.",
-  "description": "Overlapping angular metal forms create a fish-tail surface pattern. Contact META ARC to discuss the finish, module dimensions and suitability for your elevation.",
+  "description": "Overlapping angular metal forms create a fish-tail surface pattern. Contact KHOMAY CLAD to discuss the finish, module dimensions and suitability for your elevation.",
   "application": "Architectural elevations, screens and feature detailing, subject to project review",
   "specs": [
     "Dimensions and material thickness to be confirmed for the project",
@@ -399,7 +399,7 @@ export const metalSystems: MetalSystem[] = [
   "name": "Hexa Mesh",
   "type": "Matrix & Screens",
   "subtitle": "A hexagonal openwork screen for patterned architectural surfaces.",
-  "description": "A hexagonal openwork screen for patterned architectural surfaces. Contact META ARC to discuss the finish, module dimensions and suitability for your elevation.",
+  "description": "A hexagonal openwork screen for patterned architectural surfaces. Contact KHOMAY CLAD to discuss the finish, module dimensions and suitability for your elevation.",
   "application": "Architectural elevations, screens and feature detailing, subject to project review",
   "specs": [
     "Dimensions and material thickness to be confirmed for the project",
@@ -414,7 +414,7 @@ export const metalSystems: MetalSystem[] = [
   "name": "Pyramid Matrix",
   "type": "Matrix & Screens",
   "subtitle": "A repeating pyramid-inspired matrix adds geometric depth to metal cladding.",
-  "description": "A repeating pyramid-inspired matrix adds geometric depth to metal cladding. Contact META ARC to discuss the finish, module dimensions and suitability for your elevation.",
+  "description": "A repeating pyramid-inspired matrix adds geometric depth to metal cladding. Contact KHOMAY CLAD to discuss the finish, module dimensions and suitability for your elevation.",
   "application": "Architectural elevations, screens and feature detailing, subject to project review",
   "specs": [
     "Dimensions and material thickness to be confirmed for the project",
@@ -429,7 +429,7 @@ export const metalSystems: MetalSystem[] = [
   "name": "Tree Matrix",
   "type": "Matrix & Screens",
   "subtitle": "Tree-inspired repeating modules create an organic metal surface.",
-  "description": "Tree-inspired repeating modules create an organic metal surface. Contact META ARC to discuss the finish, module dimensions and suitability for your elevation.",
+  "description": "Tree-inspired repeating modules create an organic metal surface. Contact KHOMAY CLAD to discuss the finish, module dimensions and suitability for your elevation.",
   "application": "Architectural elevations, screens and feature detailing, subject to project review",
   "specs": [
     "Dimensions and material thickness to be confirmed for the project",
@@ -444,7 +444,7 @@ export const metalSystems: MetalSystem[] = [
   "name": "C Channel",
   "type": "Rafters & Louvers",
   "subtitle": "C-section metal profiles for architectural detailing and project-specific assemblies.",
-  "description": "C-section metal profiles for architectural detailing and project-specific assemblies. Contact META ARC to discuss the finish, module dimensions and suitability for your elevation.",
+  "description": "C-section metal profiles for architectural detailing and project-specific assemblies. Contact KHOMAY CLAD to discuss the finish, module dimensions and suitability for your elevation.",
   "application": "Architectural elevations, screens and feature detailing, subject to project review",
   "specs": [
     "Dimensions and material thickness to be confirmed for the project",
