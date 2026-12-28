@@ -1,7 +1,7 @@
 import EnquirySubmit from '../components/EnquirySubmit';
 import { useRef, useState, type FormEvent } from 'react';
 import { Link } from 'react-router-dom';
-import { submitEnquiry } from '../lib/enquiry';
+import { maxEnquiryFileMB, submitEnquiry } from '../lib/enquiry';
 
 const field = 'w-full rounded-2xl border border-white/15 bg-[#0d0d0d] px-4 py-4 text-base text-white outline-none focus:border-[#295bff]';
 
@@ -48,7 +48,7 @@ export default function ContactPage({ onOpenConsultationModal }: { onOpenConsult
             <input className={field} name="city" required autoComplete="address-level2" placeholder="City" aria-label="City" />
             <textarea className={field} name="message" required rows={3} placeholder="What do you need?" aria-label="Message" />
             <label className="block rounded-2xl border border-dashed border-white/20 p-4 text-sm text-neutral-400 cursor-pointer">
-              {fileName || "Attach a JPG, PNG, PDF or DWG (optional, up to 4 MB)"}
+              {fileName || `Attach a JPG, PNG, PDF or DWG (optional, up to ${maxEnquiryFileMB} MB)`}
               <input type="file" name="file" accept=".jpg,.jpeg,.png,.pdf,.dwg" className="sr-only" onChange={e => setFileName(e.target.files?.[0]?.name || '')} />
             </label>
             {error && <p role="alert" className="text-sm text-red-400">{error}</p>}

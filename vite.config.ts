@@ -1,11 +1,11 @@
-import { SITE_URL } from './scripts/site-url.mjs';
+import { SITE_URL, MAX_ENQUIRY_FILE_MB } from './scripts/site-url.mjs';
 import { enquiryDevPlugin } from './scripts/enquiry-dev.mjs';
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import path from 'path';
 
 export default defineConfig({
-  define: { __SITE_URL__: JSON.stringify(SITE_URL) },
+  define: { __SITE_URL__: JSON.stringify(SITE_URL), __MAX_ENQUIRY_FILE_MB__: JSON.stringify(MAX_ENQUIRY_FILE_MB) },
   plugins: [react(), enquiryDevPlugin()],
   resolve: {
     alias: {
