@@ -19,15 +19,22 @@ export default function SmoothScroll() {
   useLayoutEffect(() => {
     let disposed = false, timer: ReturnType<typeof setTimeout> | undefined;
     const content = document.getElementById('smooth-content');
-    let height = content?.offsetHeight ?? 0;
-    const refresh = () => { clearTimeout(timer); timer = setTimeout(() => { if (!disposed) { ScrollTrigger.refresh(); height = content?.offsetHeight ?? 0; } }, 120); };
-    const observer = new ResizeObserver(() => { const next = content?.offsetHeight ?? 0; if (Math.abs(next-height)>1) { height=next;refresh(); } });
+    let height: number | undefined;
+    const refresh = () => {
+      clearTimeout(timer);
+      timer = setTimeout(() => { if (!disposed) ScrollTrigger.refresh(); }, 120);
+    };
+    // Refresh for a real layout change, not every lazy image load during a swipe.
+    const observer = new ResizeObserver(([entry]) => {
+      const next = entry.contentRect.height;
+      if (height !== undefined && Math.abs(next - height) > 1) refresh();
+      height = next;
+    });
     if (content) observer.observe(content);
-    document.addEventListener('load', refresh, true);
-    document.fonts.ready.then(() => { if (!disposed) refresh(); });
+    document.fonts?.ready.then(() => { if (!disposed) refresh(); });
     ScrollSmoother.get()?.scrollTop(0);window.scrollTo({top:0,behavior:'instant'});
     const frame = requestAnimationFrame(refresh);
-    return () => { disposed=true;clearTimeout(timer);cancelAnimationFrame(frame);observer.disconnect();document.removeEventListener('load',refresh,true); };
+    return () => { disposed=true;clearTimeout(timer);cancelAnimationFrame(frame);observer.disconnect(); };
   }, [pathname]);
   return null;
 }

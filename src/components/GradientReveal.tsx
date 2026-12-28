@@ -11,7 +11,7 @@ export default function GradientReveal() {
     const media = gsap.matchMedia();
     media.add('(prefers-reduced-motion: no-preference)', () => {
       const ctx = gsap.context(() => {
-        const tl = gsap.timeline({ scrollTrigger: { trigger: root.current, start: 'top top', end: () => `+=${Math.round((root.current?.clientHeight || window.innerHeight) * 1.8)}`, pin: true, scrub: .3, invalidateOnRefresh: true } });
+        const tl = gsap.timeline({ scrollTrigger: { trigger: root.current, start: 'top top', end: () => `+=${Math.round((root.current?.clientHeight || window.innerHeight) * 1.1)}`, pin: true, scrub: .3, invalidateOnRefresh: true } });
         tl.to('.gradient-opening', { autoAlpha: 0, y: -24, duration: .3 })
           .to('.gradient-ink', { yPercent: -110, duration: 1.2, ease: 'none' }, 0)
           .fromTo('.gradient-message', { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: .4 }, .65)

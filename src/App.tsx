@@ -1,8 +1,9 @@
+import PageReveal from './components/PageReveal';
 import Seo from './components/Seo';
 import ElevationServicesPage from './pages/ElevationServicesPage';
 import SmoothScroll from './components/SmoothScroll';
-import { Routes, Route, useLocation, Navigate } from 'react-router-dom';
-import { useEffect, useState } from 'react';
+import { Routes, Route, Navigate } from 'react-router-dom';
+import { useState } from 'react';
 import { MotionConfig } from 'framer-motion';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
@@ -21,14 +22,6 @@ import ContactPage from './pages/ContactPage';
 import PrivacyPage from './pages/PrivacyPage';
 import NotFoundPage from './pages/NotFoundPage';
 
-function ScrollToTop() {
-  const { pathname } = useLocation();
-  useEffect(() => {
-    window.scrollTo({ top: 0, behavior: 'instant' });
-  }, [pathname]);
-  return null;
-}
-
 function App() {
   const [bookingOpen, setBookingOpen] = useState(false);
 
@@ -37,6 +30,7 @@ function App() {
       <Seo /><SmoothScroll />
       <Navbar onBookMeeting={() => setBookingOpen(true)} />
 
+      <PageReveal />
       <div id="smooth-wrapper"><div id="smooth-content">
       <div className="flex-grow">
         <Routes>

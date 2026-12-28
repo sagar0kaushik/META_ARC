@@ -1,6 +1,7 @@
+import EnquirySubmit from './EnquirySubmit';
 import { submitEnquiry } from '../lib/enquiry';
 import { useBodyScrollLock } from '../hooks/useBodyScrollLock';
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, CheckCircle, Calendar, Clock, Send, ShieldCheck } from 'lucide-react';
 
@@ -25,6 +26,7 @@ export default function BookingModal({ isOpen, onClose }: BookingModalProps) {
 
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
+  const submittingRef = useRef(false);
   const [submitted, setSubmitted] = useState(false);
   const [refId, setRefId] = useState('');
 
@@ -45,10 +47,14 @@ export default function BookingModal({ isOpen, onClose }: BookingModalProps) {
   }, [isOpen, onClose]);
 
   const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault(); if(loading) return;setError('');setLoading(true);
+    e.preventDefault();
+    if (submittingRef.current) return;
+    submittingRef.current = true;
+    setError('');
+    setLoading(true);
     try {const result=await submitEnquiry({...formData,message:formData.notes,source:'Consultation booking'});setRefId(result.requestId);setSubmitted(true);}
     catch(error){setError(error instanceof Error ? error.message : 'Unable to save enquiry.');}
-    finally{setLoading(false);}
+    finally { submittingRef.current = false; setLoading(false); }
   };
 
   const handleReset = () => {
@@ -114,8 +120,8 @@ export default function BookingModal({ isOpen, onClose }: BookingModalProps) {
                 </p>
 
                 <form onSubmit={handleSubmit} className="flex flex-col gap-5">
-{error && <p role="alert" className="text-sm text-red-300">{error}</p>}
-<label className="block text-sm">City<input required value={formData.city} onChange={e=>setFormData({...formData,city:e.target.value})} className="mt-2 block w-full rounded-lg bg-neutral-900 border border-neutral-700 p-3" placeholder="Project city" /></label>
+                  {error && <p role="alert" className="text-sm text-red-300">{error}</p>}
+                  <label className="block text-sm">City<input required value={formData.city} onChange={e=>setFormData({...formData,city:e.target.value})} className="mt-2 block w-full rounded-lg bg-neutral-900 border border-neutral-700 p-3" placeholder="Project city" /></label>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="block text-xs uppercase tracking-architectural text-[#A3A3A3] mb-1.5">
@@ -259,7 +265,7 @@ export default function BookingModal({ isOpen, onClose }: BookingModalProps) {
                     </span>
                   </p>
 
-                  <div className="pt-2 flex items-center justify-end gap-3">
+                  <div className="pt-2 flex flex-wrap items-center justify-end gap-3">
                     <button
                       type="button"
                       onClick={onClose}
@@ -267,20 +273,10 @@ export default function BookingModal({ isOpen, onClose }: BookingModalProps) {
                     >
                       Cancel
                     </button>
-                    <button
-                      type="submit"
-                      disabled={loading}
-                      className="fill-button px-6 py-3 rounded-full text-xs uppercase tracking-architectural font-medium bg-[#E9E6DE] text-black hover:bg-white transition-all flex items-center gap-2 disabled:opacity-50"
-                    >
-                      {loading ? (
-                        <span>Transmitting Request...</span>
-                      ) : (
-                        <>
-                          <span>Submit Consultation Request</span>
-                          <Send size={13} />
-                        </>
-                      )}
-                    </button>
+                    <EnquirySubmit pending={loading} className="fill-button px-6 py-3 rounded-full text-xs uppercase tracking-architectural font-medium bg-[#E9E6DE] text-black hover:bg-white transition-all flex items-center gap-2">
+                      <span>Submit Consultation Request</span>
+                      <Send size={13} />
+                    </EnquirySubmit>
                   </div>
                 </form>
               </div>

@@ -282,7 +282,7 @@ export const metalSystems: MetalSystem[] = [
       'PVD brass, brushed copper, titanium black & platinum metallic finishes',
       'Acoustic dampening pads to absorb environmental vibration',
     ],
-    image: '/facades/drive/pendant_matrix.png',
+    image: '/facades/drive/pendant_matrix.webp',
     category: 'Matrix & Screens',
   },
   {

@@ -1,5 +1,6 @@
 import { projects } from './projectsData';
-export const siteUrl = 'https://metaarc.com';
+declare const __SITE_URL__: string;
+export const siteUrl = __SITE_URL__;
 export const seoPages: Record<string, { title: string; description: string }> = {
   '/': { title: 'KHOMAY CLAD | Metal Facades & House Elevation in Delhi NCR', description: 'Architectural metal facades, house front elevation, WPC, ACP and HPL systems. Design, manufacturing and fabrication for Gurugram, Delhi NCR and India.' },
   '/products': { title: 'Facade & Exterior Cladding Systems | KHOMAY CLAD India', description: 'Explore metal facade systems, WPC louvers and custom ACP and HPL cladding for residential and commercial exterior elevations.' },
@@ -21,7 +22,7 @@ export function getSeo(path: string) {
   const project = projects.find(p => `/projects/${p.slug}` === canonicalPath);
   const info = seoPages[canonicalPath] || (project ? { title: `${project.title} | KHOMAY CLAD ${project.completed ? "Completed Facade" : "Project Gallery"}`, description: `${project.description} ${project.completed ? "Completed metal facade photography." : "Exterior elevation photography from the KHOMAY CLAD gallery."}` } : { title: 'Page Not Found | KHOMAY CLAD', description: 'Explore KHOMAY CLAD facade systems or contact our team for your architectural elevation project.' });
   const canonical = siteUrl + (canonicalPath === '/' ? '/' : canonicalPath);
-  return { ...info, canonical, noindex: !seoPages[canonicalPath] && !project, image: `${siteUrl}/hero/parametric.webp` };
+  return { ...info, canonical, noindex: !seoPages[canonicalPath] && !project, image: `${siteUrl}${project?.image ?? '/hero/parametric.webp'}` };
 }
 export function getStructuredData(path: string) {
   const seo = getSeo(path);

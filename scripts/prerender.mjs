@@ -1,7 +1,8 @@
+import { SITE_URL } from './site-url.mjs';
 import { build } from 'esbuild';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
-await build({ entryPoints: ['src/entry-server.tsx'], outfile: 'node_modules/.KHOMAY CLAD-ssr.cjs', bundle: true, platform: 'node', format: 'cjs', jsx: 'automatic', external: ['react', 'react-dom', 'react-dom/server'], loader: { '.css': 'empty' } });
+await build({ define: { __SITE_URL__: JSON.stringify(SITE_URL) }, entryPoints: ['src/entry-server.tsx'], outfile: 'node_modules/.KHOMAY CLAD-ssr.cjs', bundle: true, platform: 'node', format: 'cjs', jsx: 'automatic', external: ['react', 'react-dom', 'react-dom/server'], loader: { '.css': 'empty' } });
 const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 try {
   const { render, indexableRoutes, routeAliases, getSeo, getStructuredData, siteUrl } = (await import('../node_modules/.KHOMAY CLAD-ssr.cjs')).default;
