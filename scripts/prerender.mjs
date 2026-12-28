@@ -1,8 +1,8 @@
-import { SITE_URL, MAX_ENQUIRY_FILE_MB } from './site-url.mjs';
+import { SITE_URL, MAX_ENQUIRY_FILE_MB, TEST_NOINDEX } from './site-url.mjs';
 import { build } from 'esbuild';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
-await build({ define: { __SITE_URL__: JSON.stringify(SITE_URL), __MAX_ENQUIRY_FILE_MB__: JSON.stringify(MAX_ENQUIRY_FILE_MB) }, entryPoints: ['src/entry-server.tsx'], outfile: 'node_modules/.KHOMAY CLAD-ssr.cjs', bundle: true, platform: 'node', format: 'cjs', jsx: 'automatic', external: ['react', 'react-dom', 'react-dom/server'], loader: { '.css': 'empty' } });
+await build({ define: { __SITE_URL__: JSON.stringify(SITE_URL), __MAX_ENQUIRY_FILE_MB__: JSON.stringify(MAX_ENQUIRY_FILE_MB), __TEST_NOINDEX__: JSON.stringify(TEST_NOINDEX) }, entryPoints: ['src/entry-server.tsx'], outfile: 'node_modules/.KHOMAY CLAD-ssr.cjs', bundle: true, platform: 'node', format: 'cjs', jsx: 'automatic', external: ['react', 'react-dom', 'react-dom/server'], loader: { '.css': 'empty' } });
 const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 try {
   const { render, indexableRoutes, routeAliases, getSeo, getStructuredData, siteUrl } = (await import('../node_modules/.KHOMAY CLAD-ssr.cjs')).default;
@@ -19,7 +19,7 @@ try {
   for (const [from, to] of Object.entries(routeAliases)) {
     const file = path.join('dist', from, 'index.html');
     await mkdir(path.dirname(file), { recursive: true });
-    await writeFile(file, `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=${to}"><link rel="canonical" href="${siteUrl}${to}"><title>Redirecting | KHOMAY CLAD</title></head><body><a href="${to}">Continue to KHOMAY CLAD</a></body></html>`);
+    await writeFile(file, `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0;url=${to}"><link rel="canonical" href="${siteUrl}${to}"><title>Redirecting | KHOMAY CLAD</title></head><body><a href="${to}">Continue to KHOMAY CLAD</a></body></html>`);
   }
   await writeFile('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${indexableRoutes.map(route => `<url><loc>${siteUrl}${route}</loc></url>`).join('')}</urlset>`);
   await writeFile('dist/robots.txt', `User-agent: *\nAllow: /\nSitemap: ${siteUrl}/sitemap.xml\n`);
