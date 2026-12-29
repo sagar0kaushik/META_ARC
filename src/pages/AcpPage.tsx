@@ -144,17 +144,13 @@ export default function AcpPage() {
                   </div>
                 </form>
               ) : (
-                <div className="py-10 text-center">
+                <div role="status" className="py-10 text-center">
                   <div className="w-12 h-12 rounded-full bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 mx-auto mb-3">
                     <CheckCircle2 size={24} />
                   </div>
-                  <h3 className="text-xl font-light text-white mb-2">Demand Received</h3>
-                  <p className="text-xs text-[#A3A3A3] max-w-sm mx-auto leading-relaxed font-light mb-4">
-                    Thank you, <span className="text-white">{name}</span>. Your specification demand for{' '}
-                    <span className="text-amber-300">{demandCity}</span> has been routed to our regional elevation desk in DLF Phase 2.
-                  </p>
-                  <p className="text-[11px] font-mono text-[#737373]">
-                    Our engineers will contact you at {phone} within 24 hours.
+                  <h3 className="text-xl font-light text-white mb-2">Thank you for your enquiry.</h3>
+                  <p className="text-sm text-[#A3A3A3] max-w-sm mx-auto leading-relaxed font-light">
+                    Our team will get back to you shortly.
                   </p>
                 </div>
               )}

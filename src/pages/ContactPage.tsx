@@ -39,7 +39,11 @@ export default function ContactPage({ onOpenConsultationModal }: { onOpenConsult
       <div className="enquiry max-w-lg mx-auto">
         <h1 className="text-4xl md:text-5xl font-light text-center">Tell us about your project</h1>
         {receipt ? (
-          <p role="status" className="mt-10 rounded-3xl border border-white/15 p-8 text-center text-lg">Thank you. Your enquiry has been saved. Reference: {receipt}.</p>
+          <p role="status" className="mt-10 rounded-3xl border border-white/15 p-8 text-center">
+            <span className="block text-xl font-light">Thank you for your enquiry.</span>
+            <span className="mt-2 block text-sm text-neutral-400">Our team will get back to you shortly.</span>
+            <span className="mt-5 block text-xs text-neutral-500">Reference: {receipt}</span>
+          </p>
         ) : (
           <form onSubmit={send} className="mt-8 space-y-3">
             <input name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />

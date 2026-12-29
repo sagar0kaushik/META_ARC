@@ -288,14 +288,10 @@ export default function BookingModal({ isOpen, onClose }: BookingModalProps) {
                 <span className="text-[11px] font-mono uppercase tracking-wide-arch text-emerald-400 mb-1">
                   CONSULTATION REQUEST LOGGED
                 </span>
-                <h4 className="text-2xl font-light text-[#F5F5F3] mb-3">
-                  Thank you, {formData.name}
-                </h4>
-                <p className="text-sm text-[#A3A3A3] max-w-md leading-relaxed mb-6">
-                  Your project consultation details have been recorded. Our architectural partners will review your requirements and reach out via phone/WhatsApp within 24 hours.
-                </p>
-                <div className="p-3 px-5 rounded-lg bg-[#141414] border border-[#262626] font-mono text-xs text-[#E9E6DE] mb-8">
-                  Reference: {refId}
+                <div role="status" className="flex flex-col items-center">
+                  <h4 className="text-2xl font-light text-[#F5F5F3] mb-3">Thank you for your enquiry.</h4>
+                  <p className="text-sm text-[#A3A3A3] max-w-md leading-relaxed mb-6">Our team will get back to you shortly.</p>
+                  <p className="text-xs text-neutral-500 mb-8">Reference: {refId}</p>
                 </div>
                 <button
                   onClick={handleReset}
