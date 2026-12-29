@@ -640,3 +640,77 @@ html[data-theme="light"] .file-hero .hero-material-orbit { background: transpare
   .enquiry-submit-progress::-webkit-progress-bar { background: #dfbd77; border-radius: inherit; }
   .enquiry-submit-progress::-webkit-progress-value { animation: none; }
 }
+
+/* The cream theme applies to the complete document, including route wrappers and
+   portalled dialogs. Photo/canvas overlays keep their original contrast. */
+html[data-theme="light"] {
+  --cream-page: #fbf5e6;
+  --cream-card: #f2e9d9;
+  --cream-elevated: #fffaf1;
+  --cream-ink: #292820;
+  --cream-muted: #625b50;
+  --cream-rule: rgba(62, 51, 37, .23);
+  background: var(--cream-page);
+  color: var(--cream-ink);
+}
+html[data-theme="light"] body { color: var(--cream-ink); background: var(--cream-page); }
+html[data-theme="light"] :is(.bg-black, [class~="bg-[#000000]"], .file-hero, .project-orbit):not(:where(.on-media,.on-media *)) { background-color: var(--cream-page); }
+html[data-theme="light"] :is([class~="bg-[#080808]"], [class~="bg-[#101010]"], [class~="bg-[#141414]"], [class~="bg-[#0d0d0d]"], [class~="bg-[#0D0D0D]"], [class~="bg-[#161410]"], [class~="bg-[#191815]"], [class~="bg-[#090C16]"], [class~="bg-[#050505]"], .bg-neutral-900, .bg-neutral-950):not(:where(.on-media,.on-media *)) { background-color: var(--cream-card); }
+html[data-theme="light"] :is([class~="bg-white/5"], [class~="bg-white/10"], [class~="bg-white/20"], [class~="bg-white/[0.02]"], [class~="bg-white/[0.04]"], [class~="bg-[#E9E6DE]/20"]):not(:where(.on-media,.on-media *)) { background-color: rgba(83, 66, 43, .08); }
+html[data-theme="light"] :is(.text-white, [class~="text-[#F5F5F3]"], [class~="text-[#E9E6DE]"], [class~="text-[#E5E0D8]"]):not(:where(.on-media,.on-media *, .reveal-text, .reveal-text *, .project-orbit.minimal .project-orbit-card > div, .project-orbit.minimal .project-orbit-card > div *, [class~="bg-black/70"], [class~="bg-black/80"], [class~="bg-[#295BFF]"], [class~="bg-[#295bff]"], [class~="bg-[#2049d4]"], [class~="bg-[#204adc]"])) { color: var(--cream-ink); }
+html[data-theme="light"] :is([class~="text-[#A3A3A3]"], [class~="text-[#737373]"], [class~="text-[#A5A8AE]"], [class~="text-[#B5AFA5]"], [class~="text-[#8C8A85]"], [class~="text-[#cfd1d5]"], [class~="text-[#666]"], .text-neutral-300, .text-neutral-400, .text-neutral-500):not(:where(.on-media,.on-media *)) { color: var(--cream-muted); }
+html[data-theme="light"] :is(.text-amber-300,.text-amber-400):not(:where(.on-media,.on-media *)) { color: #80500f; }
+html[data-theme="light"] :is(.text-red-300,.text-red-400):not(:where(.on-media,.on-media *)) { color: #a42b2b; }
+html[data-theme="light"] .text-emerald-400:not(:where(.on-media,.on-media *)) { color: #136347; }
+html[data-theme="light"] :is([class~="border-[#1F1F1F]"], [class~="border-[#262626]"], [class~="border-[#2B2319]"], [class~="border-[#E9E6DE]"], .border-neutral-700, .border-white, [class~="border-white/5"], [class~="border-white/10"], [class~="border-white/15"], [class~="border-white/20"], [class~="border-white/30"], [class~="border-white/40"]):not(:where(.on-media,.on-media *)) { border-color: var(--cream-rule); }
+
+/* Inverse buttons and selected filter pills remain distinct from the cream canvas. */
+html[data-theme="light"] :is(.bg-white,[class~="bg-[#E9E6DE]"],[class~="bg-[#e9e6de]"]):not(:where(.on-media,.on-media *)) { background-color: var(--cream-ink); }
+html[data-theme="light"] :is(.bg-white,[class~="bg-[#E9E6DE]"],[class~="bg-[#e9e6de]"]).text-black:not(:where(.on-media,.on-media *)),
+html[data-theme="light"] [aria-pressed="true"].text-black:not(:where(.on-media,.on-media *)) { color: var(--cream-page); }
+html[data-theme="light"] [class~="text-black/60"]:not(:where(.on-media,.on-media *)) { color: #ddd1bf; }
+html[data-theme="light"] :is([class~="hover:bg-white/5"],[class~="hover:bg-white/10"],[class~="hover:bg-white/[0.06]"]):hover:not(:where(.on-media,.on-media *)) { background-color: rgba(83,66,43,.12); }
+html[data-theme="light"] [class~="hover:bg-white"]:hover:not(:where(.on-media,.on-media *)) { background-color: var(--cream-ink); color: var(--cream-page); }
+html[data-theme="light"] :is([class~="hover:text-white"],[class~="group-hover:text-white"]):hover:not(:where(.on-media,.on-media *, .fill-button, [class~="hover:bg-white"])) { color: var(--cream-ink); }
+html[data-theme="light"] .group:hover [class~="group-hover:text-white"]:not(:where(.on-media,.on-media *)) { color: var(--cream-ink); }
+html[data-theme="light"] :is(input, textarea, select) { color: var(--cream-ink); accent-color: #295bff; }
+html[data-theme="light"] :is(input, textarea)::placeholder { color: var(--cream-muted); opacity: .8; }
+html[data-theme="light"] select option { background: var(--cream-elevated); color: var(--cream-ink); }
+
+/* Header, mobile menu, footer and standalone component surfaces. */
+html[data-theme="light"] .thin-nav { background: rgba(251,245,230,.96); border-color: var(--cream-rule); }
+html[data-theme="light"] .thin-nav [class~="grid-cols-3"] { background: var(--cream-elevated) !important; border-color: var(--cream-rule) !important; box-shadow: 0 24px 60px rgba(62,51,37,.18) !important; }
+html[data-theme="light"] [class~="bg-black/95"] { background-color: rgba(251,245,230,.98); }
+html[data-theme="light"] .site-footer { background: radial-gradient(70% 40% at 50% 45%, rgba(201,168,130,.14), transparent 70%), var(--cream-page); }
+html[data-theme="light"] .studio-stats { background: var(--cream-card); border-color: var(--cream-rule); }
+html[data-theme="light"] .stat-number,
+html[data-theme="light"] .file-hero,
+html[data-theme="light"] .project-orbit-controls { color: var(--cream-ink); }
+html[data-theme="light"] :is(.stat-item p,.file-hero-masthead > span,.file-hero-heading > span,.file-hero-summary,.file-hero-summary > span,.file-selection > p,.file-selection > div span,.file-controls span) { color: var(--cream-muted); }
+html[data-theme="light"] .file-hero-bottom { background: var(--cream-page); border-color: var(--cream-rule); }
+html[data-theme="light"] :is(.file-controls button,.file-close,.project-orbit-controls button,.enquiry > form,.enquiry > p[role="status"]) { border-color: var(--cream-rule); color: var(--cream-ink); }
+html[data-theme="light"] .project-orbit-card:not(.minimal .project-orbit-card) { background: var(--cream-card); border-color: var(--cream-rule); }
+html[data-theme="light"] .project-orbit:not(.minimal) .project-orbit-card :is(span,h2,p) { color: var(--cream-ink); }
+html[data-theme="light"] :is(.glass-surface,.glass-surface-dense) { background: var(--cream-elevated); border-color: var(--cream-rule); }
+html[data-theme="light"] .hero-button:not(.is-solid) { color: var(--cream-ink); border-color: var(--cream-rule); }
+html[data-theme="light"] .hero-button.is-solid { color: var(--cream-page); border-color: var(--cream-ink); background: var(--cream-ink); }
+html[data-theme="light"] :is(.hero-button,.fill-button):is(:hover,:focus-visible) { color: #fff; }
+html[data-theme="light"] .fill-button:not(:where(.on-media,.on-media *)) { background: var(--cream-ink); border-color: var(--cream-ink); color: var(--cream-page); }
+html[data-theme="light"] .fill-button:is(:hover,:focus-visible) { color: #fff; }
+html[data-theme="light"] .progress-button:not(.is-sending,.is-sent) { background: var(--cream-ink); color: var(--cream-page); }
+html[data-theme="light"] .gradient-reveal { color: var(--cream-ink); background: var(--cream-elevated); }
+html[data-theme="light"] .gradient-ink { background: var(--cream-card); }
+html[data-theme="light"] .gradient-ink::after { background: radial-gradient(ellipse at 50% 0, var(--cream-card) 45%, #ded0b8 57%, #deb88e55 65%, transparent 74%); }
+html[data-theme="light"] :is(.gradient-opening,.gradient-ending) { color: var(--cream-ink); background-color: transparent; }
+html[data-theme="light"] .gradient-message { color: var(--cream-ink); background-color: transparent; }
+html[data-theme="light"] :is(.gradient-message p,.gradient-ending p) { color: var(--cream-muted); }
+
+html[data-theme="light"] [class~="hover:bg-[#141414]"]:hover:not(:where(.on-media,.on-media *)) { background-color: #e9deca; }
+html[data-theme="light"] [class~="text-[#6d8cff]"]:not(:where(.on-media,.on-media *)) { color: #3458b9; }
+html[data-theme="light"] .group:hover [class~="group-hover:text-white/60"]:not(:where(.on-media,.on-media *)) { color: var(--cream-muted); }
+html[data-theme="light"] .group:hover [class~="group-hover:text-[#E9E6DE]"]:not(:where(.on-media,.on-media *)) { color: var(--cream-ink); }
+/* Stable snapshot order for the two-way circular ink spread. */
+::view-transition-group(root) { animation: none; }
+::view-transition-image-pair(root) { isolation: isolate; }
+::view-transition-old(root) { z-index: 1; }
+::view-transition-new(root) { z-index: 2; }

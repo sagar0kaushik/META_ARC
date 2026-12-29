@@ -1,6 +1,12 @@
 import { useEffect, useState } from 'react';
 import { Moon, Sun } from 'lucide-react';
 
+type Theme = 'light' | 'dark';
+type ThemeTransition = { ready: Promise<void>; finished: Promise<void>; skipTransition: () => void };
+let activeTransition: ThemeTransition | undefined;
+let pendingTheme: Theme | undefined;
+let revision = 0;
+
 export default function ThemeToggle() {
   const [light, setLight] = useState(false);
   useEffect(() => {
@@ -13,20 +19,41 @@ export default function ThemeToggle() {
     return () => watch.disconnect();
   }, []);
   const toggle = (e: React.MouseEvent) => {
-    const next = light ? 'dark' : 'light';
-    const apply = () => { document.documentElement.dataset.theme = next; };
-    const doc = document as Document & { startViewTransition?: (cb: () => void) => { ready: Promise<void> } };
-    if (!doc.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) apply();
-    else {
-      // Circular wipe that grows from the button to the farthest corner.
-      const box = e.currentTarget.getBoundingClientRect(), x = box.x + box.width / 2, y = box.y + box.height / 2;
-      const r = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
-      doc.startViewTransition(apply).ready.then(() => document.documentElement.animate(
-        { clipPath: [`circle(0 at ${x}px ${y}px)`, `circle(${r}px at ${x}px ${y}px)`] },
-        { duration: 650, easing: 'cubic-bezier(.65,0,.35,1)', pseudoElement: '::view-transition-new(root)' }
-      )).catch(() => {});
+    const root = document.documentElement;
+    const next: Theme = (pendingTheme ?? root.dataset.theme) === 'light' ? 'dark' : 'light';
+    const id = ++revision;
+    pendingTheme = next;
+    activeTransition?.skipTransition();
+    activeTransition = undefined;
+    const apply = () => {
+      if (id !== revision) return;
+      root.dataset.theme = next;
+      pendingTheme = undefined;
+      try { localStorage.setItem('theme', next); } catch { /* storage can be blocked */ }
+    };
+    const doc = document as Document & { startViewTransition?: (cb: () => void) => ThemeTransition };
+    if (!doc.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      apply();
+      return;
     }
-    try { localStorage.setItem('theme', next); } catch { /* storage can be blocked */ }
+    // Expand the new theme from the actual button to the farthest viewport corner.
+    const box = e.currentTarget.getBoundingClientRect();
+    const x = box.x + box.width / 2, y = box.y + box.height / 2;
+    const radius = Math.ceil(Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y))) + 2;
+    const transition = doc.startViewTransition(apply) as ThemeTransition;
+    activeTransition = transition;
+    transition.ready.then(() => {
+      if (id !== revision) return;
+      root.animate({
+        clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${radius}px at ${x}px ${y}px)`],
+      }, {
+        duration: 650, easing: 'cubic-bezier(.65,0,.35,1)', fill: 'backwards',
+        pseudoElement: '::view-transition-new(root)',
+      });
+    }).catch(() => { /* interrupted or unsupported animation: the theme still applies */ });
+    transition.finished.catch(() => {}).finally(() => {
+      if (activeTransition === transition) activeTransition = undefined;
+    });
   };
   return (
     <button type="button" onClick={toggle} aria-label={light ? 'Switch to dark mode' : 'Switch to light mode'}
