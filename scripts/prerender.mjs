@@ -23,5 +23,11 @@ try {
   }
   await writeFile('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${indexableRoutes.map(route => `<url><loc>${siteUrl}${route}</loc></url>`).join('')}</urlset>`);
   await writeFile('dist/robots.txt', `User-agent: *\nAllow: /\nSitemap: ${siteUrl}/sitemap.xml\n`);
+  // Cloudflare Pages serves everything directly from the CDN except this single API route.
+  if (process.env.CF_PAGES === '1' || process.env.CF_PAGES_URL) {
+    await writeFile('dist/_routes.json', JSON.stringify({ version: 1, include: ['/api/enquiry', '/api/enquiry/'], exclude: [] }) + '\n');
+    const previewHeaders = 'https://:project.pages.dev/*\n  X-Robots-Tag: noindex\n\nhttps://:version.:project.pages.dev/*\n  X-Robots-Tag: noindex\n';
+    await writeFile('dist/_headers', TEST_NOINDEX ? '/*\n  X-Robots-Tag: noindex\n' : previewHeaders);
+  }
   console.log(`Prerendered ${indexableRoutes.length} searchable pages, redirects, sitemap and 404.`);
 } finally { /* No preview server is needed for static rendering. */ }
