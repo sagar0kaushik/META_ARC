@@ -27,7 +27,8 @@ export default function HomePage() {
   return (
     <div className="bg-black text-white">
       <div className="md:hidden"><CardFileHero /></div>
-      <div className="hidden md:block"><DesktopHero /></div>
+      <div className="hero-stage hidden md:block"><DesktopHero /></div>
+      <div id="studio" className="contents md:block md:relative bg-black">
       <AnimatedStats />
 
       <section className={`${wrap} py-14 md:py-20`}>
@@ -77,6 +78,7 @@ export default function HomePage() {
         </summary>
         <ElevationServices compact />
       </details>
+      </div>
     </div>
   );
 }
