@@ -8,7 +8,7 @@ let pendingTheme: Theme | undefined;
 let revision = 0;
 
 export default function ThemeToggle() {
-  const [light, setLight] = useState(false);
+  const [light, setLight] = useState(true);
   useEffect(() => {
     // The hero and the navbar each have a button, so both follow the attribute.
     const root = document.documentElement;
